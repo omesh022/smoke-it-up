@@ -1,7 +1,6 @@
 {
-  "name": "react-vite-tailwind",
-  "private": true,
-  "version": "0.0.0",
+  "name": "smoke-it-up",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -24,5 +23,8 @@
     "typescript": "5.9.3",
     "vite": "7.3.2",
     "vite-plugin-singlefile": "2.3.0"
-  }
+  },
+  "description": "Fast-paced arcade simulation game built with React, TypeScript, Vite, and Tailwind CSS.",
+  "license": "MIT",
+  "author": "Omesh Kumar"
 }
